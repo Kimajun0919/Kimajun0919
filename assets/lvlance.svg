@@ -1,16 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="288" viewBox="0 0 720 288" role="img" aria-labelledby="title desc">
-<title id="title">Lvlance — 레벨런스</title>
-<desc id="desc">LIVE AUDIO MONITORING. building.</desc>
-<rect x="1" y="1" width="718" height="286" rx="14" fill="#111820" stroke="#2A3542"/>
-<path d="M32 226H688" stroke="#2A3542"/>
-<path d="M488 151H682" stroke="#9FBBED" stroke-opacity=".13"/>
-<path d="M502 142V160M518 121V181M534 132V170M550 102V200M566 119V183M582 83V219M598 112V190M614 125V177M630 104V198M646 132V170M662 141V161" stroke="#9FBBED" stroke-width="5" stroke-linecap="round" stroke-opacity=".6"/>
-<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
-<text x="32" y="43" fill="#A4B1C0" font-size="11" font-weight="500" letter-spacing="1.4">03 / LIVE AUDIO MONITORING</text>
-<circle cx="596" cy="39" r="3.5" fill="#9FBBED"/>
-<text x="609" y="43" fill="#9FBBED" font-size="10" font-weight="600" letter-spacing="1.2">BUILDING</text>
-<text x="30" y="126" fill="#F5F7FA" font-size="54" font-weight="650" letter-spacing="-1.5">Lvlance</text>
-<text x="32" y="164" fill="#AEBBC9" font-size="17" font-weight="400" letter-spacing="0">레벨런스</text>
-<text x="32" y="260" fill="#9FBBED" font-size="11" font-weight="500" letter-spacing="1.3">LISTEN  /  UNDERSTAND  /  ADJUST</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<title id="t">Lvlance — 레벨런스 · Hear what's off, know what to check</title>
+<desc id="d">LIVE AUDIO MONITORING. In Development.</desc>
+<defs>
+  <linearGradient id="silver-lvlance" x1="0" y1="0" x2="0.35" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.48" stop-color="#F3EEE2"/>
+    <stop offset="1" stop-color="#CDC5B6" stop-opacity="0.82"/>
+  </linearGradient>
+  <radialGradient id="beam-lvlance" cx="0.95" cy="-0.1" r="0.75" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#F3EEE2" stop-opacity="0.16"/>
+    <stop offset="0.45" stop-color="#F3EEE2" stop-opacity="0.04"/>
+    <stop offset="1" stop-color="#F3EEE2" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edge-lvlance" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.12"/>
+  </linearGradient>
+  <clipPath id="clip-lvlance"><rect width="720" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip-lvlance)"><rect width="720" height="300" fill="#0B0B0C"/><rect width="720" height="300" fill="url(#beam-lvlance)"/></g><rect x="0.5" y="0.5" width="719" height="299" rx="21.5" fill="none" stroke="url(#edge-lvlance)"/>
+<g><g stroke="#E6DFD0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"><path d="M512 140 L512 140 L525 122 L538 166 L551 100 L564 154 L577 110 L590 178 L603 118 L616 150 L629 106 L642 160 L655 128 L668 140"/><path d="M512 196H668" stroke-opacity="0.35"/></g></g>
+<g font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <text x="36" y="52" fill="#8C887F" font-size="11.5" font-weight="600" letter-spacing="1.8">LIVE AUDIO MONITORING</text>
+  <rect x="540.6" y="33" width="143.39999999999998" height="26" rx="13" fill="#D9B98A" fill-opacity="0.08" stroke="#D9B98A" stroke-opacity="0.35"/>
+  <circle cx="553.6" cy="46" r="3" fill="#D9B98A"/>
+  <text x="562.6" y="50" fill="#D9B98A" font-size="10.5" font-weight="700" letter-spacing="1.2">IN DEVELOPMENT</text>
+  <text x="34" y="150" fill="url(#silver-lvlance)" font-size="44" font-weight="700" letter-spacing="-1.6">Lvlance</text>
+  <text x="36" y="188" fill="#C9C4B8" font-size="17" font-weight="500">레벨런스 · Hear what's off, know what to check</text>
+  <path d="M36 236H684" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <text x="36" y="266" fill="#8C887F" font-size="11.5" font-weight="600" letter-spacing="1.6">LISTEN  ·  DIAGNOSE  ·  SUGGEST EQ</text>
 </g>
 </svg>

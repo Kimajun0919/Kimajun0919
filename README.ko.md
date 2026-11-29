@@ -4,146 +4,136 @@
 
 </div>
 
+<img width="100%" alt="김하준 — Design experiences. Connect possibilities. LIGHT OF LIFE CEO & Experience Architect." src="./assets/profile-hero.svg" />
+
 <div align="center">
 
-<img width="100%" alt="Hajun Kim — Closer to the Core. Product Builder · PM · Developer" src="./assets/profile-hero.svg" />
+**CEO & Experience Architect · [LIGHT OF LIFE](https://lightoflife.work/)**
 
-**Product Builder · LIGHT OF LIFE 운영**
-
-문제를 찾고, 실제로 쓰이는 제품을 만들어 출시합니다.
-
-[제품 보기](https://lightoflife.work/projects) · [LIGHT OF LIFE](https://lightoflife.work/) · [LinkedIn](https://www.linkedin.com/in/hajunkim) · [Email](mailto:kimjun9760@naver.com)
+[프로젝트](https://lightoflife.work/projects) · [LIGHT OF LIFE](https://lightoflife.work/) · [LIGHTOFLIFE-Lab](https://github.com/LIGHTOFLIFE-Lab) · [LinkedIn](https://www.linkedin.com/in/hajunkim) · [Email](mailto:hajunkim@lightoflife.work)
 
 </div>
 
 <br/>
 
-**LIGHT OF LIFE를 운영하는 김하준**입니다. 기획과 개발, AI와 운영을 연결해 아이디어를 실제로 사용할 수 있는 서비스로 만듭니다.
+Creative Venture Studio **LIGHT OF LIFE**의 CEO & Experience Architect **김하준**입니다.
 
-이 계정과 [LIGHTOFLIFE-Lab](https://github.com/LIGHTOFLIFE-Lab)에서 직접 만든 제품과 도구를 관리합니다. 소스 코드를 비공개로 운영하는 제품도 있습니다.
+사람이 겪는 문제를 발견하고, 경험의 목적과 흐름을 설계한 뒤, 필요한 기술·공간·콘텐츠·시스템을 연결해 해결 방법을 구현합니다. 작업은 이 계정과 **[LIGHTOFLIFE-Lab](https://github.com/LIGHTOFLIFE-Lab)**에서 관리하며, 소스를 비공개로 운영하는 제품도 있습니다.
 
 ---
 
-## 대표 프로젝트 · Selected Products
+## 제품 · Products
 
-출시해 운영하는 서비스와, 그다음으로 만들고 있는 제품입니다.
+LIGHT OF LIFE가 지금 운영하는 것과, 다음으로 만들고 있는 것입니다.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-[![찰떡 — AI 프롬프트 생성·실행 서비스](./assets/chaltteok.svg)](https://chaltteok.cc/)
+[![CHALTTEOK — 제품 브랜드](./assets/chaltteok.svg)](https://chaltteok.cc/)
 
-### 찰떡 · Chaltteok
+**CHALTTEOK · 찰떡** — 대충 말해도 알아듣는 AI, 걱정 없이 마음 편히 쓰게 되는 AI. **CHALTTEOK Prompt · AI TEST · PII**를 하나로 묶은 제품 브랜드입니다.
 
-**운영 중 · AI 서비스**
-
-평소 말하듯 요청하면 빠진 조건을 먼저 묻고, 바로 쓸 수 있는 프롬프트로 만들어 줍니다. 만든 자리에서 실행하고, 결과가 아쉬우면 이유를 골라 개선할 수 있습니다.
-
-제품 기획과 구현부터 출시·운영·개선까지 직접 이어가는 AI 서비스입니다.
-
-[**찰떡 사용하기 →**](https://chaltteok.cc/)
+[chaltteok.cc ↗](https://chaltteok.cc/) · [CHALTTEOK Prompt ↗](https://prompt.chaltteok.cc/)
 
 </td>
 <td width="50%" valign="top">
 
-[![좋은 시선 — 뉴스와 관점을 이해하는 서비스](./assets/good-seeseon.svg)](https://goodseeseon.link/)
+[![CHALTTEOK AI TEST — 운영 중](./assets/aitest.svg)](https://aitest.chaltteok.cc/)
 
-### 좋은 시선
+**CHALTTEOK AI TEST** — 실제 업무 과제로 AI 활용 역량을 진단하고 훈련합니다. AI를 업무에 쓰기 시작한 사람을 위한 서비스입니다.
 
-**운영 중 · 뉴스 웹앱**
-
-뉴스의 사건과 배경을 쉽게 풀고, 서로 다른 관점의 이유와 근거를 함께 전합니다. 구체적인 질문과 풀이, 원문 출처를 연결해 스스로 이해하고 판단할 수 있도록 돕습니다.
-
-뉴스를 읽고 생각하는 경험을 더 쉽게 만들기 위해 직접 제작하고 출시한 서비스입니다.
-
-[**좋은 시선 읽어보기 →**](https://goodseeseon.link/)
+[aitest.chaltteok.cc ↗](https://aitest.chaltteok.cc/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-[![레벨런스 — 라이브 음향 모니터링](./assets/lvlance.svg)](https://github.com/LIGHTOFLIFE-Lab/LoLvlance)
+[![좋은 시선 — 운영 중](./assets/good-seeseon.svg)](https://goodseeseon.link/)
 
-### 레벨런스 · Lvlance
+**좋은 시선 · Good Seeseon** — 무슨 일이 있었고, 왜 중요하며, 사람들은 왜 다르게 보는지. 확인할 수 있는 출처와 함께 전합니다.
 
-**개발 중 · 라이브 음향 모니터링**
-
-소규모 예배·공연 현장에서 무엇이 이상한지, 다음으로 무엇을 확인해야 하는지 판단할 수 있도록 돕습니다. 브라우저 구현인 LoLvlance는 마이크 입력을 지속적으로 분석해 음향 이슈와 첫 단계 EQ 가이드를 제공합니다.
-
-현장의 필요를 바탕으로 제품 기획, 브라우저 오디오 모니터링, ML 연동을 연결합니다.
-
-[**LoLvlance 살펴보기 →**](https://github.com/LIGHTOFLIFE-Lab/LoLvlance)
+[goodseeseon.link ↗](https://goodseeseon.link/)
 
 </td>
 <td width="50%" valign="top">
 
-[![SAːIT × saːlt — 개발 중인 다음 제품](./assets/next-product.svg)](https://lightoflife.work/projects#salt)
+[![LOL AX Studio — 운영 중](./assets/lol-ax-studio.svg)](https://lolax.studio.lightoflife.work/)
 
-### 개발 중인 다음 제품 · SAːIT × saːlt
+**LOL AX Studio** — 경험 설계를 업무에 적용합니다. 일을 이해하고 없앨 일을 먼저 없앤 뒤, 자동화·AI·시스템으로 바꾸고 효과를 검증합니다.
 
-**개발 중 · 앱**
+[lolax.studio ↗](https://lolax.studio.lightoflife.work/)
 
-LIGHT OF LIFE의 다음 앱 제품을 개발하고 있습니다. 제품의 상세 내용은 공개를 준비하고 있습니다.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[**프로젝트 소식 보기 →**](https://lightoflife.work/projects#salt)
+[![CHALTTEOK PII — 개발 중](./assets/chaltteok-pii.svg)](https://lightoflife.work/projects#chaltteok-pii)
+
+**CHALTTEOK PII** — 문서의 맥락은 남기고, 개인정보는 찰떡같이. 문서를 AI나 외부에 넘기기 전에 개인정보를 가려 줍니다.
+
+[프로젝트 ↗](https://lightoflife.work/projects#chaltteok-pii)
+
+</td>
+<td width="50%" valign="top">
+
+[![Lvlance — 개발 중](./assets/lvlance.svg)](https://github.com/LIGHTOFLIFE-Lab/LoLvlance)
+
+**Lvlance · 레벨런스** — 소규모 예배·공연 팀이 무엇이 어긋났고 무엇부터 확인할지 알 수 있게, 첫 단계 EQ 가이드까지 제안합니다.
+
+[LoLvlance ↗](https://github.com/LIGHTOFLIFE-Lab/LoLvlance)
 
 </td>
 </tr>
 </table>
 
-[LIGHT OF LIFE 제품 페이지 보기 →](https://lightoflife.work/projects)
+**그 밖에** — 의뢰 프로젝트 [16P1 국민대학교 도자공예학과 졸업전시 웹사이트](https://kmuceramics2026.lightoflife.work/ko/)(웹 개발) · 세대 간 대화 서비스 **뜰**(개발 중) · **Space**·**Experience** 스튜디오(기획 중).
 
 ---
 
 ## 도구와 실험 · Tools & Experiments
 
-업무와 리서치, 일상의 필요에서 출발해 직접 만든 소프트웨어입니다. 공개 저장소와 내부 도구, 프로토타입을 함께 소개합니다.
+업무와 리서치, 일상의 필요에서 출발해 직접 만든 소프트웨어입니다.
 
-| 프로젝트 | 만든 것 | 코드 |
+| 프로젝트 | 하는 일 | 코드 |
 |:---|:---|:---|
-| **[DevLink-MCP](https://github.com/LIGHTOFLIFE-Lab/DevLink-MCP)** | 로컬 서버 설정, MCP 연결, 파일 동기화·배포·롤백 도구 | 공개 |
-| **[Markup TXT Studio](https://github.com/LIGHTOFLIFE-Lab/Markup-TXT-Studio)** | `ai.txt`·`llms.txt` 생성과 구조화 데이터 마크업 검색 워크스페이스 | 공개 |
+| **[DevLink-MCP](https://github.com/LIGHTOFLIFE-Lab/DevLink-MCP)** | 서버 설정, MCP 연결, 파일 동기화·배포·롤백 | 공개 |
+| **[Markup TXT Studio](https://github.com/LIGHTOFLIFE-Lab/Markup-TXT-Studio)** | `ai.txt`·`llms.txt` 생성과 구조화 데이터 마크업 검색 | 공개 |
 | **[GEO Tools](https://github.com/LIGHTOFLIFE-Lab/GEO-TESTER)** · [GEO-DEMO](https://github.com/LIGHTOFLIFE-Lab/GEO-DEMO) | AI 검색을 위한 웹사이트 진단·탐색 실험 | 공개 |
-| **[SeeWe](https://github.com/Kimajun0919/SeeWe)** | 서울시 공개 데이터로 혼잡도 추정과 교통 정보를 보여주는 지도 기반 MVP | 공개 |
-| **[Yield Balance](https://github.com/Kimajun0919/Money-Balance)** | 개인 자산 관리와 리밸런싱을 위한 프로토타입 | 공개 |
-| **[하늘의 걸음](https://github.com/LIGHTOFLIFE-Lab/Bibleverses-Card-Template)** | 성경 구절 추천과 공유할 수 있는 말씀 카드 이미지 | 공개 |
-| **HK Maintenance AI** | 유지보수 요청 처리, 유사 사례 검색, 사람의 검토를 연결하는 RAG·에이전트 워크플로 | 비공개 |
-| **LawTrace** | 근거 추적과 출처 검증을 갖춘 법률 리서치·사건 분석 시스템 | 비공개 |
+| **[SeeWe](https://github.com/Kimajun0919/SeeWe)** | 서울시 공개 데이터로 혼잡도와 교통 정보를 보여주는 지도 기반 MVP | 공개 |
+| **[Yield Balance](https://github.com/Kimajun0919/Money-Balance)** | 개인 자산 관리·리밸런싱 프로토타입 | 공개 |
+| **[하늘의 걸음](https://github.com/LIGHTOFLIFE-Lab/Bibleverses-Card-Template)** | 성경 구절 추천과 공유용 말씀 카드 | 공개 |
+| **LawTrace** | 근거 추적과 출처 검증을 갖춘 법률 리서치 | 비공개 |
 | **WorshipFlow** | 예배 현장을 위한 음원 분리와 라이브 반주 제어 | 비공개 |
-| **Worshipbook** | 찬양 인도자와 팀원을 위한 콘티 구성·악보 화면 동기화 | 비공개 |
-| **We-Are-Artists** | 신진 아티스트를 위한 쇼케이스·아카이브 플랫폼 기획, 사업 설계, 프론트엔드 데모 | 비공개 |
+| **Worshipbook** | 찬양팀을 위한 콘티 구성·악보 화면 동기화 | 비공개 |
+| **We-Are-Artists** | 신진 아티스트 쇼케이스·아카이브 플랫폼 기획 | 비공개 |
 
 ---
 
-## 기술과 배경 · Stack & Background
+## 일하는 방식 · How I work
 
-| 영역 | 주로 하는 일과 사용하는 기술 |
+**발견 → 정의 → 설계 → 구현 → 검증.** 사람과 그 앞의 문제에서 출발해 어떤 경험이어야 하는지 정하고, 필요한 것을 연결해 만들고, 실제로 달라졌는지 확인합니다.
+
+| 영역 | 주로 하는 일과 기술 |
 |:---|:---|
-| **제품 기획** | 문제 발견, PRD, IA, 사용자 흐름, 우선순위, 프로젝트 관리 |
-| **웹·백엔드** | TypeScript, JavaScript, React, Next.js, Node.js, Python |
+| **경험·제품 기획** | 문제 발견, PRD, IA, 사용자·서비스 흐름, 우선순위, PM |
+| **웹·백엔드** | TypeScript, React, Next.js, Node.js, Python, FastAPI |
 | **AI·자동화** | LLM 연동, RAG, MCP, 에이전트 워크플로, API 연동 |
 | **설계·운영** | Figma, Notion, Git / GitHub, QA, 배포, 프로세스 개선 |
+| **무대·음향** | 공연 기획, 진행 순서 설계, 음향·현장 세팅 |
 
-**경영학·지능형소프트웨어·Apple Developer Academy**를 배경으로 웹·앱 개발과 프로덕트·프로젝트 관리를 경험했습니다.
-
-문제의 맥락을 이해하고, 만들 수 있는 범위를 정의하고, 직접 구현해 사용 과정에서 개선합니다.
+경영학, 지능형소프트웨어(대학원 수료), Apple Developer Academy를 배경으로 합니다.
 
 ---
 
 ## 연락처 · Contact
 
-함께 풀고 싶은 문제가 있다면 편하게 연락해 주세요.
+어떤 경험을 만들고 싶으신가요?
 
-[Email](mailto:kimjun9760@naver.com) · [LinkedIn](https://www.linkedin.com/in/hajunkim) · [LIGHT OF LIFE](https://lightoflife.work/) · [LIGHTOFLIFE-Lab](https://github.com/LIGHTOFLIFE-Lab)
-
-<div align="center">
+[hajunkim@lightoflife.work](mailto:hajunkim@lightoflife.work) · [LinkedIn](https://www.linkedin.com/in/hajunkim) · [LIGHT OF LIFE](https://lightoflife.work/) · [LIGHTOFLIFE-Lab](https://github.com/LIGHTOFLIFE-Lab)
 
 <br/>
 
-**Closer to the Core.**
-
-<sub>문제를 찾고 · 제품을 만들고 · 출시하고 · 계속 개선합니다</sub>
-
-</div>
+<img width="100%" alt="Let light shine out of darkness." src="./assets/footer.svg" />

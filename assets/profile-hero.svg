@@ -1,23 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
-<title id="title">Hajun Kim — Closer to the Core.</title>
-<desc id="desc">Product Builder, PM, Developer. Founder of LIGHT OF LIFE. I build, launch, and improve products.</desc>
-<rect x="1" y="1" width="1278" height="338" rx="20" fill="#111820" stroke="#2A3542"/>
-<path d="M916 48V292" stroke="#2A3542"/>
-<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
-<text x="56" y="54" fill="#A4B1C0" font-size="13" font-weight="500" letter-spacing="2.5">HAJUN KIM  /  LIGHT OF LIFE</text>
-<rect x="56" y="82" width="38" height="3" rx="1.5" fill="#8BD7BF"/>
-<text x="52" y="159" fill="#F5F7FA" font-size="62" font-weight="650" letter-spacing="-2">Closer to the Core.</text>
-<text x="56" y="207" fill="#AEBBC9" font-size="24" font-weight="400" letter-spacing="0">I build, launch, and improve products.</text>
-<text x="56" y="288" fill="#8BD7BF" font-size="12" font-weight="650" letter-spacing="2">PRODUCT BUILDER</text>
-<text x="239" y="288" fill="#A4B1C0" font-size="12" font-weight="500" letter-spacing="1.5">PM  /  DEVELOPER</text>
-<text x="956" y="62" fill="#A4B1C0" font-size="11" font-weight="500" letter-spacing="2">FROM IDEA TO USE</text>
-<text x="956" y="117" fill="#617387" font-size="12" font-weight="500" letter-spacing="0">01</text>
-<text x="999" y="117" fill="#DCE4ED" font-size="18" font-weight="500" letter-spacing="0">Find the problem</text>
-<text x="956" y="169" fill="#617387" font-size="12" font-weight="500" letter-spacing="0">02</text>
-<text x="999" y="169" fill="#DCE4ED" font-size="18" font-weight="500" letter-spacing="0">Build the product</text>
-<text x="956" y="221" fill="#617387" font-size="12" font-weight="500" letter-spacing="0">03</text>
-<text x="999" y="221" fill="#DCE4ED" font-size="18" font-weight="500" letter-spacing="0">Ship &amp; learn</text>
-<text x="956" y="273" fill="#617387" font-size="12" font-weight="500" letter-spacing="0">04</text>
-<text x="999" y="273" fill="#8BD7BF" font-size="18" font-weight="500" letter-spacing="0">Keep improving</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
+<title id="t">Hajun Kim — Design experiences. Connect possibilities.</title>
+<desc id="d">CEO &amp; Experience Architect at LIGHT OF LIFE. Discover, define, design, build, verify.</desc>
+<defs>
+  <linearGradient id="silver-hero" x1="0" y1="0" x2="0.35" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.48" stop-color="#F3EEE2"/>
+    <stop offset="1" stop-color="#CDC5B6" stop-opacity="0.82"/>
+  </linearGradient>
+  <radialGradient id="beam-hero" cx="0.08" cy="-0.15" r="0.75" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#F3EEE2" stop-opacity="0.16"/>
+    <stop offset="0.45" stop-color="#F3EEE2" stop-opacity="0.04"/>
+    <stop offset="1" stop-color="#F3EEE2" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edge-hero" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.12"/>
+  </linearGradient>
+  <clipPath id="clip-hero"><rect width="1280" height="420" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip-hero)"><rect width="1280" height="420" fill="#0B0B0C"/><rect width="1280" height="420" fill="url(#beam-hero)"/></g><rect x="0.5" y="0.5" width="1279" height="419" rx="21.5" fill="none" stroke="url(#edge-hero)"/>
+<path d="M880 64V356" stroke="#FFFFFF" stroke-opacity="0.08"/>
+<g font-family="Pretendard, 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <text x="64" y="78" fill="#8C887F" font-size="13" font-weight="600" letter-spacing="2.6">HAJUN KIM  ·  LIGHT OF LIFE</text>
+  <text x="60" y="178" fill="url(#silver-hero)" font-size="66" font-weight="700" letter-spacing="-3">Design experiences.</text>
+  <text x="60" y="254" fill="url(#silver-hero)" font-size="66" font-weight="700" letter-spacing="-3">Connect possibilities.</text>
+  <path d="M64 304H104" stroke="#F3EEE2" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="122" y="310" fill="#C9C4B8" font-size="19" font-weight="600" letter-spacing="-0.2">CEO &amp; Experience Architect</text>
+  <text x="64" y="352" fill="#8C887F" font-size="15" font-weight="400">사람이 겪는 문제를 발견하고, 경험을 설계해 현실로 구현합니다.</text>
+  <text x="928" y="80" fill="#8C887F" font-size="12" font-weight="600" letter-spacing="2.4">HOW I WORK</text>
+  <text x="928" y="118" fill="#5E5B55" font-size="12" font-weight="600" letter-spacing="1">01</text><text x="968" y="118" fill="#C9C4B8" font-size="21" font-weight="500" letter-spacing="-0.3">Discover</text><path d="M928 138H1210" stroke="#FFFFFF" stroke-opacity="0.07"/><text x="928" y="170" fill="#5E5B55" font-size="12" font-weight="600" letter-spacing="1">02</text><text x="968" y="170" fill="#C9C4B8" font-size="21" font-weight="500" letter-spacing="-0.3">Define</text><path d="M928 190H1210" stroke="#FFFFFF" stroke-opacity="0.07"/><text x="928" y="222" fill="#5E5B55" font-size="12" font-weight="600" letter-spacing="1">03</text><text x="968" y="222" fill="#C9C4B8" font-size="21" font-weight="500" letter-spacing="-0.3">Design</text><path d="M928 242H1210" stroke="#FFFFFF" stroke-opacity="0.07"/><text x="928" y="274" fill="#5E5B55" font-size="12" font-weight="600" letter-spacing="1">04</text><text x="968" y="274" fill="#C9C4B8" font-size="21" font-weight="500" letter-spacing="-0.3">Build</text><path d="M928 294H1210" stroke="#FFFFFF" stroke-opacity="0.07"/><text x="928" y="326" fill="#5E5B55" font-size="12" font-weight="600" letter-spacing="1">05</text><text x="968" y="326" fill="url(#silver-hero)" font-size="21" font-weight="600" letter-spacing="-0.3">Verify</text>
 </g>
 </svg>

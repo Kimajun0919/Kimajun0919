@@ -4,146 +4,136 @@
 
 </div>
 
+<img width="100%" alt="Hajun Kim — Design experiences. Connect possibilities. CEO & Experience Architect at LIGHT OF LIFE." src="./assets/profile-hero.svg" />
+
 <div align="center">
 
-<img width="100%" alt="Hajun Kim — Closer to the Core. Product Builder · PM · Developer" src="./assets/profile-hero.svg" />
+**CEO & Experience Architect · [LIGHT OF LIFE](https://lightoflife.work/)**
 
-**Product Builder · Founder of LIGHT OF LIFE**
-
-From problem discovery to a product people can use.
-
-[Products](https://lightoflife.work/projects) · [LIGHT OF LIFE](https://lightoflife.work/) · [LinkedIn](https://www.linkedin.com/in/hajunkim) · [Email](mailto:kimjun9760@naver.com)
+[Projects](https://lightoflife.work/projects) · [LIGHT OF LIFE](https://lightoflife.work/) · [LIGHTOFLIFE-Lab](https://github.com/LIGHTOFLIFE-Lab) · [LinkedIn](https://www.linkedin.com/in/hajunkim) · [Email](mailto:hajunkim@lightoflife.work)
 
 </div>
 
 <br/>
 
-I'm **Hajun Kim**, founder of **LIGHT OF LIFE**. I connect product planning, development, AI, and operations to turn ideas into services people can use.
+I'm **Hajun Kim**, CEO & Experience Architect of **LIGHT OF LIFE**, a creative venture studio.
 
-My work lives across this account and **[LIGHTOFLIFE-Lab](https://github.com/LIGHTOFLIFE-Lab)**, including products whose source code is private.
+I find the problems people run into, design the purpose and flow of the experience, and bring together the technology, space, content, and systems needed to solve them. Most of that work happens here and in **[LIGHTOFLIFE-Lab](https://github.com/LIGHTOFLIFE-Lab)**; some products keep their source private.
 
 ---
 
-## Selected Products
+## Products
 
-Live services first, followed by the products I am building next.
+What LIGHT OF LIFE runs today, and what comes next.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-[![Chaltteok — AI prompt workspace](./assets/chaltteok.svg)](https://chaltteok.cc/)
+[![CHALTTEOK — product brand](./assets/chaltteok.svg)](https://chaltteok.cc/)
 
-### Chaltteok · 찰떡
+**CHALTTEOK · 찰떡** — AI that understands what you mean and is safe to use with peace of mind. One brand for **CHALTTEOK Prompt**, **AI TEST**, and **PII**.
 
-**Live · AI service**
-
-Turn an everyday request into a prompt you can use. Chaltteok asks about missing conditions, builds the prompt, and lets you run it in the same place. Feedback helps refine the result without rewriting the request from scratch.
-
-I take the product from planning and implementation through launch, operations, and iteration.
-
-[**Try Chaltteok →**](https://chaltteok.cc/)
+[chaltteok.cc ↗](https://chaltteok.cc/) · [CHALTTEOK Prompt ↗](https://prompt.chaltteok.cc/)
 
 </td>
 <td width="50%" valign="top">
 
-[![Good Seeseon — News and perspectives](./assets/good-seeseon.svg)](https://goodseeseon.link/)
+[![CHALTTEOK AI TEST — live](./assets/aitest.svg)](https://aitest.chaltteok.cc/)
 
-### Good Seeseon · 좋은 시선
+**CHALTTEOK AI TEST** — Assesses and trains AI skills through real work tasks, for people starting to use AI at work.
 
-**Live · News web app**
-
-Understand what happened, the background, and why different perspectives exist. The service connects accessible explanations with reasons, evidence, questions, and original sources so readers can form their own judgment.
-
-A product I built and launched to make news easier to understand and think through.
-
-[**Read Good Seeseon →**](https://goodseeseon.link/)
+[aitest.chaltteok.cc ↗](https://aitest.chaltteok.cc/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-[![Lvlance — Live audio monitoring](./assets/lvlance.svg)](https://github.com/LIGHTOFLIFE-Lab/LoLvlance)
+[![Good Seeseon — live](./assets/good-seeseon.svg)](https://goodseeseon.link/)
 
-### Lvlance · 레벨런스
+**Good Seeseon · 좋은 시선** — What happened, why it matters, and why people see it differently, with sources you can check.
 
-**Building · Live audio monitoring**
-
-Help small worship and live teams understand what sounds off and what to check next. The LoLvlance browser implementation analyzes microphone input continuously and provides issue guidance and first-step EQ suggestions.
-
-Product planning, browser audio monitoring, and ML integration grounded in the needs of people running sound on site.
-
-[**Explore LoLvlance →**](https://github.com/LIGHTOFLIFE-Lab/LoLvlance)
+[goodseeseon.link ↗](https://goodseeseon.link/)
 
 </td>
 <td width="50%" valign="top">
 
-[![SAːIT × saːlt — Next product in development](./assets/next-product.svg)](https://lightoflife.work/projects#salt)
+[![LOL AX Studio — live](./assets/lol-ax-studio.svg)](https://lolax.studio.lightoflife.work/)
 
-### Next Product · SAːIT × saːlt
+**LOL AX Studio** — Experience design applied to work: understand the work, remove what isn't needed, rebuild the rest with automation, AI, and systems, and verify the effect.
 
-**Building · App**
+[lolax.studio ↗](https://lolax.studio.lightoflife.work/)
 
-The next app product from LIGHT OF LIFE is in development. Product details are being prepared for public introduction.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[**Follow the project →**](https://lightoflife.work/projects#salt)
+[![CHALTTEOK PII — in development](./assets/chaltteok-pii.svg)](https://lightoflife.work/projects#chaltteok-pii)
+
+**CHALTTEOK PII** — Keeps the context of a document and removes the personal data, before it goes to AI or a third party.
+
+[Project ↗](https://lightoflife.work/projects#chaltteok-pii)
+
+</td>
+<td width="50%" valign="top">
+
+[![Lvlance — in development](./assets/lvlance.svg)](https://github.com/LIGHTOFLIFE-Lab/LoLvlance)
+
+**Lvlance · 레벨런스** — Helps small worship and live teams hear what sounds off and what to check next, with first-step EQ suggestions.
+
+[LoLvlance ↗](https://github.com/LIGHTOFLIFE-Lab/LoLvlance)
 
 </td>
 </tr>
 </table>
 
-[View products at LIGHT OF LIFE →](https://lightoflife.work/projects)
+**Also at LIGHT OF LIFE** — the commissioned [16P1 graduation exhibition website](https://kmuceramics2026.lightoflife.work/en/) (web development) · **Tteul**, a conversation service across generations (in development) · **Space** and **Experience** studios (planned).
 
 ---
 
 ## Tools & Experiments
 
-Other software I build for work, research, and everyday needs. These include public repositories, internal tools, and prototypes.
+Software I build for work, research, and everyday needs.
 
-| Project | What I built | Code |
+| Project | What it does | Code |
 |:---|:---|:---|
-| **[DevLink-MCP](https://github.com/LIGHTOFLIFE-Lab/DevLink-MCP)** | Local server configuration, MCP integration, file sync, deployment, and rollback tooling | Public |
-| **[Markup TXT Studio](https://github.com/LIGHTOFLIFE-Lab/Markup-TXT-Studio)** | An `ai.txt` / `llms.txt` generator and structured-data markup search workspace | Public |
-| **[GEO Tools](https://github.com/LIGHTOFLIFE-Lab/GEO-TESTER)** · [GEO-DEMO](https://github.com/LIGHTOFLIFE-Lab/GEO-DEMO) | Website auditing and discovery experiments for AI search | Public |
-| **[SeeWe](https://github.com/Kimajun0919/SeeWe)** | A map-based MVP for crowd estimates and transport information using Seoul public data | Public |
-| **[Yield Balance](https://github.com/Kimajun0919/Money-Balance)** | A personal asset-management and rebalancing prototype | Public |
-| **[The Steps of Haneul](https://github.com/LIGHTOFLIFE-Lab/Bibleverses-Card-Template)** | Scripture recommendation and shareable verse-card images | Public |
-| **HK Maintenance AI** | RAG and agent workflows for maintenance requests, case retrieval, and human review | Private |
-| **LawTrace** | Legal research and case analysis with traceable evidence and source verification | Private |
-| **WorshipFlow** | Audio source separation and live accompaniment control for worship settings | Private |
-| **Worshipbook** | Setlists and synchronized score viewing for worship leaders and teams | Private |
-| **We-Are-Artists** | A showcase and archive platform concept, business planning, and frontend demo for emerging artists | Private |
+| **[DevLink-MCP](https://github.com/LIGHTOFLIFE-Lab/DevLink-MCP)** | Server configuration, MCP integration, file sync, deployment, and rollback | Public |
+| **[Markup TXT Studio](https://github.com/LIGHTOFLIFE-Lab/Markup-TXT-Studio)** | `ai.txt` / `llms.txt` generation and structured-data markup search | Public |
+| **[GEO Tools](https://github.com/LIGHTOFLIFE-Lab/GEO-TESTER)** · [GEO-DEMO](https://github.com/LIGHTOFLIFE-Lab/GEO-DEMO) | Website audits and discovery experiments for AI search | Public |
+| **[SeeWe](https://github.com/Kimajun0919/SeeWe)** | Map-based MVP for crowd estimates and transport using Seoul public data | Public |
+| **[Yield Balance](https://github.com/Kimajun0919/Money-Balance)** | Personal asset-management and rebalancing prototype | Public |
+| **[The Steps of Haneul](https://github.com/LIGHTOFLIFE-Lab/Bibleverses-Card-Template)** | Scripture recommendations and shareable verse cards | Public |
+| **LawTrace** | Legal research with traceable evidence and source verification | Private |
+| **WorshipFlow** | Audio source separation and live accompaniment control for worship | Private |
+| **Worshipbook** | Setlists and synchronized score viewing for worship teams | Private |
+| **We-Are-Artists** | Showcase and archive platform concept for emerging artists | Private |
 
 ---
 
-## Stack & Background
+## How I work
+
+**Discover → Define → Design → Build → Verify.** I start from the person and the problem in front of them, decide what the experience should be, connect what's needed to build it, and check that it actually worked.
 
 | Area | Focus |
 |:---|:---|
-| **Product** | Discovery, PRD, information architecture, user flows, prioritization, and project management |
-| **Web & Backend** | TypeScript, JavaScript, React, Next.js, Node.js, and Python |
-| **AI & Automation** | LLM integration, RAG, MCP, agent workflows, and API integration |
-| **Design & Operations** | Figma, Notion, Git / GitHub, QA, deployment, and process improvement |
+| **Experience & Product** | Problem discovery, PRD, information architecture, user and service flows, prioritization, PM |
+| **Web & Backend** | TypeScript, React, Next.js, Node.js, Python, FastAPI |
+| **AI & Automation** | LLM integration, RAG, MCP, agent workflows, API integration |
+| **Design & Operations** | Figma, Notion, Git / GitHub, QA, deployment, process improvement |
+| **Stage & Sound** | Live production planning, running order, sound and on-site setup |
 
-My background spans **business, intelligent software, and Apple Developer Academy**, alongside hands-on web and app development and product / project management.
-
-I start by understanding the problem, define a workable scope, build it, and improve it through use.
+Background in business, intelligent software (graduate coursework), and Apple Developer Academy.
 
 ---
 
 ## Contact
 
-Have a problem worth working on? I'd like to hear about it.
+What experience do you want to create?
 
-[Email](mailto:kimjun9760@naver.com) · [LinkedIn](https://www.linkedin.com/in/hajunkim) · [LIGHT OF LIFE](https://lightoflife.work/) · [LIGHTOFLIFE-Lab](https://github.com/LIGHTOFLIFE-Lab)
-
-<div align="center">
+[hajunkim@lightoflife.work](mailto:hajunkim@lightoflife.work) · [LinkedIn](https://www.linkedin.com/in/hajunkim) · [LIGHT OF LIFE](https://lightoflife.work/) · [LIGHTOFLIFE-Lab](https://github.com/LIGHTOFLIFE-Lab)
 
 <br/>
 
-**Closer to the Core.**
-
-<sub>Find the problem · Build the product · Ship · Keep improving</sub>
-
-</div>
+<img width="100%" alt="Let light shine out of darkness." src="./assets/footer.svg" />
