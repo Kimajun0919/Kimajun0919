@@ -22,6 +22,12 @@ I find the problems people run into, design the purpose and flow of the experien
 
 ---
 
+## Selected Work
+
+- **[16P1 graduation exhibition website](https://kmuceramics2026.lightoflife.work/en/):** I developed the site so visitors could explore the exhibition online.
+- **[Good Seeseon](https://goodseeseon.link/):** I designed a news experience that lets readers see the context, compare perspectives, and follow the sources.
+- **[CHALTTEOK](https://chaltteok.cc/):** I built a workflow that asks for missing details so people can turn a rough request into a usable prompt.
+
 ## Products
 
 What LIGHT OF LIFE runs today, and what comes next.
@@ -30,11 +36,11 @@ What LIGHT OF LIFE runs today, and what comes next.
 <tr>
 <td width="50%" valign="top">
 
-[![CHALTTEOK — product brand](./assets/chaltteok.svg)](https://chaltteok.cc/)
+[![CHALTTEOK — product brand](./assets/chaltteok-profile.svg)](https://chaltteok.cc/)
 
-**CHALTTEOK · 찰떡** — AI that understands what you mean and is safe to use with peace of mind. One brand for **CHALTTEOK Prompt**, **AI TEST**, and **PII**.
+**CHALTTEOK · 찰떡** is an AI solutions brand that helps you get unstuck at work, even when you start with a rough request. Its products are Prompt, AI TEST, PII, and SECURITY for website vulnerability assessments.
 
-[chaltteok.cc ↗](https://chaltteok.cc/) · [CHALTTEOK Prompt ↗](https://prompt.chaltteok.cc/)
+[CHALTTEOK ↗](https://chaltteok.cc/) · [Prompt ↗](https://prompt.chaltteok.cc/) · [SECURITY inquiries ↗](https://security.chaltteok.cc/)
 
 </td>
 <td width="50%" valign="top">
@@ -63,18 +69,18 @@ What LIGHT OF LIFE runs today, and what comes next.
 
 **LOL AX Studio** — Experience design applied to work: understand the work, remove what isn't needed, rebuild the rest with automation, AI, and systems, and verify the effect.
 
-[lolax.studio ↗](https://lolax.studio.lightoflife.work/)
+[LOL AX Studio ↗](https://lolax.studio.lightoflife.work/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-[![CHALTTEOK PII — in development](./assets/chaltteok-pii.svg)](https://lightoflife.work/projects#chaltteok-pii)
+[![CHALTTEOK PII preregistration](./assets/chaltteok-pii-profile.svg)](https://pii.chaltteok.cc/)
 
-**CHALTTEOK PII** — Keeps the context of a document and removes the personal data, before it goes to AI or a third party.
+**CHALTTEOK PII · Preregistration open** | Redact personal information on your device without sending the original document to an external server. The app has not launched yet.
 
-[Project ↗](https://lightoflife.work/projects#chaltteok-pii)
+[PII preregistration ↗](https://pii.chaltteok.cc/)
 
 </td>
 <td width="50%" valign="top">
@@ -89,7 +95,7 @@ What LIGHT OF LIFE runs today, and what comes next.
 </tr>
 </table>
 
-**Also at LIGHT OF LIFE** — the commissioned [16P1 graduation exhibition website](https://kmuceramics2026.lightoflife.work/en/) (web development) · **Tteul**, a conversation service across generations (in development) · **Space** and **Experience** studios (planned).
+**Also at LIGHT OF LIFE** — **Tteul**, a conversation service across generations (in development) · **Space** and **Experience** studios (planned).
 
 ---
 
