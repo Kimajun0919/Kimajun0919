@@ -22,6 +22,12 @@ Creative Venture Studio **LIGHT OF LIFE**의 CEO & Experience Architect **김하
 
 ---
 
+## 작업 사례 · Selected Work
+
+- **[16P1 졸업전시 웹사이트](https://kmuceramics2026.lightoflife.work/ko/)**: 오프라인 전시를 온라인에서도 둘러볼 수 있도록 웹사이트를 개발했습니다.
+- **[좋은 시선](https://goodseeseon.link/)**: 독자가 기사에서 배경과 다른 관점을 읽고, 출처를 직접 확인할 수 있는 뉴스 경험을 설계했습니다.
+- **[찰떡](https://chaltteok.cc/)**: 막연한 요청에서 바로 쓸 프롬프트를 만들 수 있도록, 빠진 조건을 되묻는 흐름을 만들었습니다.
+
 ## 제품 · Products
 
 LIGHT OF LIFE가 지금 운영하는 것과, 다음으로 만들고 있는 것입니다.
@@ -30,11 +36,11 @@ LIGHT OF LIFE가 지금 운영하는 것과, 다음으로 만들고 있는 것�
 <tr>
 <td width="50%" valign="top">
 
-[![CHALTTEOK — 제품 브랜드](./assets/chaltteok.svg)](https://chaltteok.cc/)
+[![CHALTTEOK — 제품 브랜드](./assets/chaltteok-profile.svg)](https://chaltteok.cc/)
 
-**CHALTTEOK · 찰떡** — 대충 말해도 알아듣는 AI, 걱정 없이 마음 편히 쓰게 되는 AI. **CHALTTEOK Prompt · AI TEST · PII**를 하나로 묶은 제품 브랜드입니다.
+**CHALTTEOK · 찰떡** | 대충 말해도, 찰떡같이 일하는 AI. 일이 막히는 순간에 바로 쓸 수 있는 AI 솔루션 브랜드입니다. Prompt, AI TEST, PII와 웹 취약점 진단 서비스 SECURITY를 만듭니다.
 
-[chaltteok.cc ↗](https://chaltteok.cc/) · [CHALTTEOK Prompt ↗](https://prompt.chaltteok.cc/)
+[찰떡 ↗](https://chaltteok.cc/) · [Prompt ↗](https://prompt.chaltteok.cc/) · [SECURITY 상담 ↗](https://security.chaltteok.cc/)
 
 </td>
 <td width="50%" valign="top">
@@ -63,18 +69,18 @@ LIGHT OF LIFE가 지금 운영하는 것과, 다음으로 만들고 있는 것�
 
 **LOL AX Studio** — 경험 설계를 업무에 적용합니다. 일을 이해하고 없앨 일을 먼저 없앤 뒤, 자동화·AI·시스템으로 바꾸고 효과를 검증합니다.
 
-[lolax.studio ↗](https://lolax.studio.lightoflife.work/)
+[LOL AX Studio ↗](https://lolax.studio.lightoflife.work/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-[![CHALTTEOK PII — 개발 중](./assets/chaltteok-pii.svg)](https://lightoflife.work/projects#chaltteok-pii)
+[![CHALTTEOK PII 사전예약](./assets/chaltteok-pii-profile.svg)](https://pii.chaltteok.cc/)
 
-**CHALTTEOK PII** — 문서의 맥락은 남기고, 개인정보는 찰떡같이. 문서를 AI나 외부에 넘기기 전에 개인정보를 가려 줍니다.
+**CHALTTEOK PII · 사전예약 중** | 문서의 맥락은 남기고, 개인정보는 찰떡같이. 원본을 외부 서버에 보내지 않고 기기에서 개인정보를 가립니다. 정식 출시 전입니다.
 
-[프로젝트 ↗](https://lightoflife.work/projects#chaltteok-pii)
+[PII 사전예약 ↗](https://pii.chaltteok.cc/)
 
 </td>
 <td width="50%" valign="top">
@@ -89,7 +95,7 @@ LIGHT OF LIFE가 지금 운영하는 것과, 다음으로 만들고 있는 것�
 </tr>
 </table>
 
-**그 밖에** — 의뢰 프로젝트 [16P1 국민대학교 도자공예학과 졸업전시 웹사이트](https://kmuceramics2026.lightoflife.work/ko/)(웹 개발) · 세대 간 대화 서비스 **뜰**(개발 중) · **Space**·**Experience** 스튜디오(기획 중).
+**그 밖에** — 세대 간 대화 서비스 **뜰**(개발 중) · **Space**·**Experience** 스튜디오(기획 중).
 
 ---
 
